@@ -1,0 +1,6 @@
+backend/__pycache__
+.env
+backend/generated_apps
+backend/temp_uploads
+backend/venv
+docs
